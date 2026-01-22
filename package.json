@@ -1,0 +1,6 @@
+{
+  "name": "cashflo-notif",
+  "dependencies": {
+    "firebase-admin": "^11.11.1"
+  }
+}
